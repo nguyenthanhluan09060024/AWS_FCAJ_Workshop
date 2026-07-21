@@ -8,11 +8,11 @@ chapter: false
 # Internship Report
 
 ### Student Information:
-&emsp; **Full Name:** WOONG HO TUAN NGUYEN
+&emsp; **Full Name:** Nguyen Thanh Luan
 
-&emsp; **Phone Number:** 0397538849
+&emsp; **Phone Number:** 0961107594
 
-&emsp; **Email:** nguyenwoong20@gmail.com
+&emsp; **Email:** nguyenthanhluan09062004@gmail.com
 
 &emsp; **University:** HUTECH University of Technology
 
@@ -22,10 +22,7 @@ chapter: false
 
 &emsp; **Internship Position:** Intern - First Cloud Journey (FCJ)
 
-&emsp; **Internship Duration:** From 20/04/2026 to 20/07/2026
-
-![Your profile picture](/images/avatar.jpg?width=600px)
-
+&emsp; **Internship Duration:** From 19/05/2026 to 30/07/2026
 ### Report Content
 
 1.  [Worklog](1-Worklog/)

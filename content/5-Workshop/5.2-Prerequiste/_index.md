@@ -57,7 +57,7 @@ You should see your account ID and the `cinemax-dev` user ARN.
 ### 4. Project source code
 
 ```bash
-git clone https://github.com/nguyenwoong20/cinemax-serverless-aws.git
+git clone https://github.com/nguyenthanhluan09060024/cinemax-serverless-aws.git
 cd cinemax-serverless-aws
 npm install
 ```
@@ -74,4 +74,4 @@ cinemax-serverless-aws/
 └── package.json
 ```
 
-You also need `appxemphim.movies.json` — the movie data exported from the original MongoDB database (available in the [cinemax-backend](https://github.com/nguyenwoong20/cinemax-backend) repository).
+You also need `appxemphim.movies.json` — the movie data exported from the original MongoDB database (available in the [cinemax-backend](https://github.com/nguyenthanhluan09060024/cinemax-backend) repository).

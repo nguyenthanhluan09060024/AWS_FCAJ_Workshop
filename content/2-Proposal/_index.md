@@ -36,8 +36,6 @@ Move the core API to AWS serverless services:
 
 ### 3. Solution Architecture
 
-![Cinemax Serverless Architecture](/images/2-Proposal/architecture.svg)
-
 #### AWS Services Used (5)
 
 | Service | Role |

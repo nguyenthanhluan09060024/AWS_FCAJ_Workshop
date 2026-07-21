@@ -12,8 +12,6 @@ In this workshop, you will migrate the backend of **Cinemax** — a real movie s
 
 By the end, the app's movie catalog, search, playback metadata **and the entire authentication system** (register, email OTP, login, Google Sign-In, password reset) run on AWS with no server to maintain and ≈ $0 monthly cost.
 
-![Cinemax Serverless Architecture](/images/2-Proposal/architecture.svg)
-
 ### Content
 
 1. [Workshop Overview](5.1-workshop-overview/)

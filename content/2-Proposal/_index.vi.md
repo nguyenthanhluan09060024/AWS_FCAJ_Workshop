@@ -36,8 +36,6 @@ Chuyển API lõi sang các dịch vụ serverless của AWS:
 
 ### 3. Kiến trúc giải pháp
 
-![Kiến trúc Cinemax Serverless](/images/2-Proposal/architecture.svg)
-
 #### Các dịch vụ AWS sử dụng (5)
 
 | Dịch vụ | Vai trò |

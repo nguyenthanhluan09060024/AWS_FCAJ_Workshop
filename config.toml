@@ -1,4 +1,4 @@
-baseURL = "https://nguyenwoong20.github.io/AWS_FCAJ_Workshop/"
+baseURL = "https://nguyenthanhluan09060024.github.io/AWS_FCAJ_Workshop/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
@@ -16,7 +16,7 @@ home = [ "HTML", "RSS", "JSON"]
   # Git hub repo link
   editURL = ""
   description = ""
-  author = "nguyenwoong20@gmail.com"
+  author = "nguyenthanhluan09062004@gmail.com"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false

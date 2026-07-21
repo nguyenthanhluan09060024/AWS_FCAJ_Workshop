@@ -57,7 +57,7 @@ Bạn sẽ thấy account ID và ARN của user `cinemax-dev`.
 ### 4. Mã nguồn project
 
 ```bash
-git clone https://github.com/nguyenwoong20/cinemax-serverless-aws.git
+git clone https://github.com/nguyenthanhluan09060024/cinemax-serverless-aws.git
 cd cinemax-serverless-aws
 npm install
 ```
@@ -74,4 +74,4 @@ cinemax-serverless-aws/
 └── package.json
 ```
 
-Bạn cũng cần file `appxemphim.movies.json` — dữ liệu phim xuất từ MongoDB gốc (có trong repository [cinemax-backend](https://github.com/nguyenwoong20/cinemax-backend)).
+Bạn cũng cần file `appxemphim.movies.json` — dữ liệu phim xuất từ MongoDB gốc (có trong repository [cinemax-backend](https://github.com/nguyenthanhluan09060024/cinemax-backend)).

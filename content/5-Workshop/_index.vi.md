@@ -12,8 +12,6 @@ Trong workshop này, bạn sẽ chuyển backend của **Cinemax** — một ứ
 
 Kết thúc workshop, danh mục phim, tìm kiếm, dữ liệu phát phim **và toàn bộ hệ thống xác thực** (đăng ký, OTP qua email, đăng nhập, Google Sign-In, đặt lại mật khẩu) của app đều chạy trên AWS — không server nào phải bảo trì, chi phí ≈ $0/tháng.
 
-![Kiến trúc Cinemax Serverless](/images/2-Proposal/architecture.svg)
-
 ### Nội dung
 
 1. [Tổng quan Workshop](5.1-workshop-overview/)

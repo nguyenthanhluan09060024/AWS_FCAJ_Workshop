@@ -8,11 +8,11 @@ chapter: false
 # Báo cáo thực tập
 
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** NGUYEN HO TUAN WOONG
+&emsp; **Họ và tên:** Nguyen Thanh Luan
 
-&emsp; **Số điện thoại:** 0397538849
+&emsp; **Số điện thoại:** 0961107594
 
-&emsp; **Email:** nguyenwoong20@gmail.com
+&emsp; **Email:** nguyenthanhluan09062004@gmail.com
 
 &emsp; **Trường:** Đại học Công nghệ TP.HCM (HUTECH)
 
@@ -22,10 +22,7 @@ chapter: false
 
 &emsp; **Vị trí thực tập:** Thực tập sinh - First Cloud Journey (FCJ)
 
-&emsp; **Thời gian thực tập:** Từ 20/04/2026 đến 20/07/2026
-
-![Ảnh đại diện](/images/avatar.jpg?width=600px)
-
+&emsp; **Thời gian thực tập:** Từ 19/05/2026 đến 30/07/2026
 ### Nội dung báo cáo
 
 1.  [Nhật ký thực tập](1-Worklog/)
